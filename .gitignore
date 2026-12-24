@@ -2,3 +2,5 @@ env
 Machine_learning_part/
 Python_Basics/
 .ipynb_checkpoints/
+catboost_info/
+submission.csv
